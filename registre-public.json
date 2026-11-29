@@ -1008,5 +1008,15 @@
   "empreinte": "017933888551bb0c73196c027752ba257333f68dd46ceab25d73bf041b99dfba",
   "statut": "valide",
   "motif": ""
+ },
+ "32c4ac5c5fbfc25a550517873cdd0248888fb34144e61ac1c9ee2790515e26a3": {
+  "date": "2026-11-29",
+  "langues": "az>fr",
+  "type": "Acte de mariage",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "ef5f226bc5c5782e027b6a10e83c43423982892934f0965d5e4802142eade2f4",
+  "statut": "valide",
+  "motif": ""
  }
 }
