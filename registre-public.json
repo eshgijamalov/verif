@@ -1148,5 +1148,15 @@
   "empreinte": "a6b29fa7722d7abd3eb561dd0b5d9fa69aaeee2213789e906527086e70d26347",
   "statut": "valide",
   "motif": ""
+ },
+ "add64df04eb95540ef64ca8996037c67a67f42d721127a76ae4c3b9f0fc5915f": {
+  "date": "2026-11-30",
+  "langues": "az>fr",
+  "type": "Lettre de demande humanitaire",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "1435a1e4de084cfe57715cb53b5242c38efb91a92182f035c1e638e1596bfd06",
+  "statut": "valide",
+  "motif": ""
  }
 }
