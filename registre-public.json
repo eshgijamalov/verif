@@ -1048,5 +1048,15 @@
   "empreinte": "a5250deaaf4dfd43e531ea2bec262576e39275959e4529547efd544cbccbe98c",
   "statut": "valide",
   "motif": ""
+ },
+ "4f0419d0f356150881f33fb7faca38dcc6cd037086615b7682d23644e38eb9c2": {
+  "date": "2026-11-30",
+  "langues": "tr>fr",
+  "type": "Lettre du parquet de Lapseki a la section cybercriminalite",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "8f4ba5fcf2979d7e1843425ccc2683893d2b03af7d462aabea8ee87cbaf75fb2",
+  "statut": "valide",
+  "motif": ""
  }
 }
