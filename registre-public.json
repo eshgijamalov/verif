@@ -1028,5 +1028,15 @@
   "empreinte": "6915f7e1eeff021b35cd591b63ed867f62e2614248d1e987bf41e00474c59612",
   "statut": "valide",
   "motif": ""
+ },
+ "2dcd2181f456b5fbb77afb2721798c3010d041bdc6da162594730738eed84449": {
+  "date": "2026-11-30",
+  "langues": "tr>fr",
+  "type": "Proces-verbal de notification et de remise en liberte",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "d51cb6581cc42c00b251165d567da14bbefc5ffaf581542c0335adebcae84c3c",
+  "statut": "valide",
+  "motif": ""
  }
 }
