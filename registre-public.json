@@ -1078,5 +1078,15 @@
   "empreinte": "195fb0cbb964abbb2da8624b077209fd487d2a918119f4c44df57cf4727087ae",
   "statut": "valide",
   "motif": ""
+ },
+ "c95c338ce21a66e043d0348f1be9a4a6e4308ff799e82419770d11feaa85ba76": {
+  "date": "2026-11-30",
+  "langues": "tr>fr",
+  "type": "Acte d'accusation parquet de Lapseki",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "d56544370db5c7e5d119518ee0154dc3d6d6f0b17b792c8a19dbd41442233b7b",
+  "statut": "valide",
+  "motif": ""
  }
 }
