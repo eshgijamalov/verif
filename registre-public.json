@@ -1128,5 +1128,15 @@
   "empreinte": "9a4469f00423909dd283081e418a532c33099536e90827c2883ca5cb8f7ffd37",
   "statut": "valide",
   "motif": ""
+ },
+ "6f2c1eec160f7c8d488a1f5a5649ed95d14f957f260d94c0f1ac81300e91504e": {
+  "date": "2026-11-30",
+  "langues": "az>fr",
+  "type": "Permis de conduire",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "9257131666498d9f020fe0f78c82892431c52d127ea470a0b06e1435c1712793",
+  "statut": "valide",
+  "motif": ""
  }
 }
