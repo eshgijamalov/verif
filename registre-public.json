@@ -1228,5 +1228,15 @@
   "empreinte": "ae073916470d6b5df577eb269a499f35e1dbcca37ebd1112266170c83f1e7534",
   "statut": "valide",
   "motif": ""
+ },
+ "44ffa5e05885ec16c5ada86b7f22b916ded6d4b28fa642ba163d0d6803f83f10": {
+  "date": "2026-12-01",
+  "langues": "az>fr",
+  "type": "Certificat de celibat",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "0308c8473ea2f7d04dd2ac9f203e9df5f7eb936663febad1a0ff71da9dbe9f1e",
+  "statut": "valide",
+  "motif": ""
  }
 }
