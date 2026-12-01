@@ -1208,5 +1208,15 @@
   "empreinte": "fa20d077cd3dc99ac16e9ec57b29bbf4564aa2ead9a3c09cba0ad388fbd7307a",
   "statut": "valide",
   "motif": ""
+ },
+ "17da8da1b63fd6eab5776c372f173600f8b57c1585315328382bb8e0c2189c54": {
+  "date": "2026-12-01",
+  "langues": "az>fr",
+  "type": "Acte de naissance (duplicata) + apostille",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "d0ee00d5b5a4e1377a9bb0f4012ed17f31ea0f1447a55f6de490edfa7b1bd15f",
+  "statut": "valide",
+  "motif": ""
  }
 }
