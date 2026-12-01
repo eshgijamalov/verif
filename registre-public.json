@@ -1198,5 +1198,15 @@
   "empreinte": "2bdb969f19c36f15e9653046084b359efc3215d90a734f6c261f2ba11947a7a6",
   "statut": "valide",
   "motif": ""
+ },
+ "5afd994032613a5ccdc1ad616fc230df6b6bd226a5f444ef361e5c6bfcfd76aa": {
+  "date": "2026-12-01",
+  "langues": "az>fr",
+  "type": "Attestation de residence",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "fa20d077cd3dc99ac16e9ec57b29bbf4564aa2ead9a3c09cba0ad388fbd7307a",
+  "statut": "valide",
+  "motif": ""
  }
 }
