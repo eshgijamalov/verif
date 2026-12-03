@@ -1248,5 +1248,15 @@
   "empreinte": "468699305ca50f0329a75af2addac2150e93f8307886d366fde07be880c239fa",
   "statut": "valide",
   "motif": ""
+ },
+ "5c5ff4606e6cdafdaa4592f0bc69706cd657bbe5c1687a3fa945c67e400271ec": {
+  "date": "2026-12-03",
+  "langues": "az>fr",
+  "type": "Acte de naissance",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "e4e5ea215f1a0fa0d4ad3b4eabf459ec60d1f88a8b6f8ba75842a2e2a201df43",
+  "statut": "valide",
+  "motif": ""
  }
 }
