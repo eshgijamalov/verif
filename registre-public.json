@@ -1308,5 +1308,15 @@
   "empreinte": "f7f6510c12ece2e217297228e19f9477f72923b2808ecc4096d48dfcdba75c42",
   "statut": "valide",
   "motif": ""
+ },
+ "0d17bcd0860b9f075cb1e6ab9573339ad6f19f6f46cec21f9b421fa6e1d741ee": {
+  "date": "2026-12-06",
+  "langues": "az>fr",
+  "type": "Recit manuscrit",
+  "pages": 3,
+  "pages_original": null,
+  "empreinte": "e4703e8bbdf4edfb4d5158e8e851aa0bb8db909a1ebe81f308f87d71db975df7",
+  "statut": "valide",
+  "motif": ""
  }
 }
