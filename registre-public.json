@@ -1328,5 +1328,15 @@
   "empreinte": "7f5fff6166dc6d3dbd25d15e8f802d901891efc931a662170471aa70068e0336",
   "statut": "valide",
   "motif": ""
+ },
+ "2aec4744582a885dabd0ffbfa38a7cea855d35de92d625ac67785fba37bb4b2d": {
+  "date": "2026-12-09",
+  "langues": "az>fr",
+  "type": "Lettre de confirmation Parti democrate d'Azerbaidja",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "5b5f5187fc80759cd946265182680c2393c7979cdd9f2eb77bb634b5c561b77d",
+  "statut": "valide",
+  "motif": ""
  }
 }
