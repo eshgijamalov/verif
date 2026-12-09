@@ -1338,5 +1338,15 @@
   "empreinte": "5b5f5187fc80759cd946265182680c2393c7979cdd9f2eb77bb634b5c561b77d",
   "statut": "valide",
   "motif": ""
+ },
+ "8dc53cccdf54bf42d7ff5df9adbda4b1742cbe9b54c6d0dbb0d0c4298c21a450": {
+  "date": "2026-12-09",
+  "langues": "tr>fr",
+  "type": "Acte d'accusation",
+  "pages": 3,
+  "pages_original": null,
+  "empreinte": "2b90a48ddddaf1959b22c5e62f1bf66d206f04f3c1c6603221097ea54372ff05",
+  "statut": "valide",
+  "motif": ""
  }
 }
