@@ -1378,5 +1378,15 @@
   "empreinte": "b1a94209c7ae45226b20db8784f6c6f7eca615f947545c1e8a55c99f602fcdb8",
   "statut": "valide",
   "motif": ""
+ },
+ "f0529995c1a14ffee811b80bfba2b2f104aaaba1857b0174c4d7ec903de026ff": {
+  "date": "2026-12-09",
+  "langues": "tr>fr",
+  "type": "PV de perquisition",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "5685c576c39cb5554d7f5a5a5e5bdf0f136744dde4c7d4b8422ff673969d4298",
+  "statut": "valide",
+  "motif": ""
  }
 }
