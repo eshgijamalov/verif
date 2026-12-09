@@ -1368,5 +1368,15 @@
   "empreinte": "eb66f7b1fa335fd6ea178db39f260221cb8275e7d5ec3924d3186146050c5fbf",
   "statut": "valide",
   "motif": ""
+ },
+ "1e2f35798f119a09c28654d19187272aba985a543c01741b9a551b64cb14824a": {
+  "date": "2026-12-09",
+  "langues": "tr>fr",
+  "type": "Mandat d'arret",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "b1a94209c7ae45226b20db8784f6c6f7eca615f947545c1e8a55c99f602fcdb8",
+  "statut": "valide",
+  "motif": ""
  }
 }
