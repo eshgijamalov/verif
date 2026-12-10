@@ -1428,5 +1428,15 @@
   "empreinte": "6fbef35014baf108199598f86a268e9e5510f35cacc3f78ad8a9188617955ff7",
   "statut": "valide",
   "motif": ""
+ },
+ "60c2dc06d85dcf5b9a7622dc454b10f534b89b47625f5caff61dbbd224e3f8cd": {
+  "date": "2026-12-10",
+  "langues": "az>fr",
+  "type": "Attestation de non-condamnation",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "d5fa6f0b3197fdec73bf877d4aa949e00c4424098d58aab6a47c98c2c127b717",
+  "statut": "valide",
+  "motif": ""
  }
 }
