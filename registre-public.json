@@ -1458,5 +1458,15 @@
   "empreinte": "e5a7c3da8f616ee1d916611fadb8db74ec11cc7819cb01305183edb9b3e5e798",
   "statut": "valide",
   "motif": ""
+ },
+ "c38c37ab46ef93b9b257ecbfece6737d2b0fa5df5e58a1fc2ba99bff2037df2d": {
+  "date": "2026-12-10",
+  "langues": "az>fr",
+  "type": "Temoignage",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "7004a24cfb68e933a4ddff49baac9e1ca33517910f83746c55091e27eda25f7a",
+  "statut": "valide",
+  "motif": ""
  }
 }
