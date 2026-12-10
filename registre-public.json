@@ -1438,5 +1438,15 @@
   "empreinte": "d5fa6f0b3197fdec73bf877d4aa949e00c4424098d58aab6a47c98c2c127b717",
   "statut": "valide",
   "motif": ""
+ },
+ "0f64d77f1c37feb832c506e7788bf2a3b9ff397968893670d5126e87ca3876b7": {
+  "date": "2026-12-10",
+  "langues": "az>fr",
+  "type": "Lettre du Parquet general",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "27aad5ab9b7d78b1080c8e3658236bd08feabb675d9faec88fad398417d7b148",
+  "statut": "valide",
+  "motif": ""
  }
 }
