@@ -1388,5 +1388,15 @@
   "empreinte": "5685c576c39cb5554d7f5a5a5e5bdf0f136744dde4c7d4b8422ff673969d4298",
   "statut": "valide",
   "motif": ""
+ },
+ "5c0eb85e9a2b0bacc9f9285107f18ed099e94dbcf970b0d08ce6bb0d17ae043d": {
+  "date": "2026-12-10",
+  "langues": "az>fr",
+  "type": "Lettre police de la route",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "f316e1f2097349863ca402402fada83c412a4872fd29004cf4ea3e542dc8e685",
+  "statut": "valide",
+  "motif": ""
  }
 }
