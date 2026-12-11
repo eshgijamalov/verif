@@ -1488,5 +1488,15 @@
   "empreinte": "beca79c99a7a2ccbcb983bcef73bf03f2e3ef19834692f91edd6c99499dbc703",
   "statut": "valide",
   "motif": ""
+ },
+ "193b340ea8a840925d252323e39bfbe70e808407c270e83888f3c18f11cb36e0": {
+  "date": "2026-12-11",
+  "langues": "tr>fr",
+  "type": "Carte d'observateur",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "800c14583fe6c6a4099f44b61cecf8e2c1aee4f2a4cbf2643f4bac2d338683d6",
+  "statut": "valide",
+  "motif": ""
  }
 }
