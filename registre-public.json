@@ -1498,5 +1498,15 @@
   "empreinte": "800c14583fe6c6a4099f44b61cecf8e2c1aee4f2a4cbf2643f4bac2d338683d6",
   "statut": "valide",
   "motif": ""
+ },
+ "ad2a7235346765f4175f2f4bd8d993e129e9e86910ecda5aca977f5a5bbf2422": {
+  "date": "2026-12-11",
+  "langues": "tr>fr",
+  "type": "Formulaire d'adhesion",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "0c063cf5d4f9de1805ca12d2bc7cfe9efbf30deb60880fb5e2c24066a61e991e",
+  "statut": "valide",
+  "motif": ""
  }
 }
