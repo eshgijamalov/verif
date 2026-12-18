@@ -1618,5 +1618,15 @@
   "empreinte": "ba58f6d30beceb7536aa53b8a6abb3a917c916cb521c1ee261801da8fd1e69b5",
   "statut": "valide",
   "motif": ""
+ },
+ "9198b22bedaafbc4092e0b14457c9441d910e3ca38b80908d5767470f0dd9725": {
+  "date": "2026-12-18",
+  "langues": "az>fr",
+  "type": "Notification de mediation",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "40d399bdfba7c730e96fd76d99458a82a8e2b59f613b33b3a2b6bf340a21d956",
+  "statut": "valide",
+  "motif": ""
  }
 }
