@@ -1528,5 +1528,15 @@
   "empreinte": "9e0fb2d372a7efd5e6c171004460c1e9c24484e4f7a2ff425e8b4abf174c4ed4",
   "statut": "valide",
   "motif": ""
+ },
+ "edc733121fc2b1828e1786c07650b14ef8ae666e97321b5cfad4d6b6646b2edb": {
+  "date": "2026-12-18",
+  "langues": "az>fr",
+  "type": "Attestation de liberation",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "14ea28d2f20d16a51fa6524d3a441beea350f3f4c4928349ff28e7c7181430ce",
+  "statut": "valide",
+  "motif": ""
  }
 }
