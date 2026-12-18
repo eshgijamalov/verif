@@ -1608,5 +1608,15 @@
   "empreinte": "6c36d4c7af4369312e567d0cc5a8260f1790ddb097b418da2072787a0a5d412e",
   "statut": "valide",
   "motif": ""
+ },
+ "cf6155dd7857546f4154a18d8752070856f4e93396de66dca6f7477238372640": {
+  "date": "2026-12-18",
+  "langues": "az>fr",
+  "type": "Diplome de licence",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "ba58f6d30beceb7536aa53b8a6abb3a917c916cb521c1ee261801da8fd1e69b5",
+  "statut": "valide",
+  "motif": ""
  }
 }
