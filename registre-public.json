@@ -1548,5 +1548,15 @@
   "empreinte": "04066349dc2785e486fab491f3073ccca69b31c0b5ba683d9f65ed4bfb9f9875",
   "statut": "valide",
   "motif": ""
+ },
+ "9606392731c78c943a5a0318b0647345e32b8c4e62bb3fda80310ddca0f88f3b": {
+  "date": "2026-12-18",
+  "langues": "tr>fr",
+  "type": "Permis de conduire",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "3dac79cb053149bf8d025276817fc2376770b1035c6d228e8b7fb9d664213814",
+  "statut": "valide",
+  "motif": ""
  }
 }
