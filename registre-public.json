@@ -1738,5 +1738,15 @@
   "empreinte": "b26e3305db8cbb9d6f0e1685eeb6d498d6273058012261fdcd3dac6a175e2113",
   "statut": "valide",
   "motif": ""
+ },
+ "87058bb09fc85401fd5bc39eedeca0354df5d2e266dae08ac31ed3b14fb3cd3f": {
+  "date": "2026-12-24",
+  "langues": "az>fr",
+  "type": "Lettre de reference",
+  "pages": 4,
+  "pages_original": null,
+  "empreinte": "8dd2341414a30b8db982b34b72ca9017ca740bd923bd3143cd41e147cb952833",
+  "statut": "valide",
+  "motif": ""
  }
 }
