@@ -1728,5 +1728,15 @@
   "empreinte": "042b9f878268113ea097ec737081cbedd31f3b82621588ad4bae411154834e5f",
   "statut": "valide",
   "motif": ""
+ },
+ "271be2aa4e83b000cfe377f796c528aea6a87f5e599ea278aeba6a6e9183e9da": {
+  "date": "2026-12-24",
+  "langues": "az>fr",
+  "type": "Article foto.info.az 20-12-2026",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "b26e3305db8cbb9d6f0e1685eeb6d498d6273058012261fdcd3dac6a175e2113",
+  "statut": "valide",
+  "motif": ""
  }
 }
