@@ -1748,5 +1748,15 @@
   "empreinte": "8dd2341414a30b8db982b34b72ca9017ca740bd923bd3143cd41e147cb952833",
   "statut": "valide",
   "motif": ""
+ },
+ "988f57f75ebe9cf6f1a68e1511774b71807be04dbe66abec6653386346104523": {
+  "date": "2026-12-27",
+  "langues": "az>fr",
+  "type": "Extrait du dossier medical",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "00c1793d7271d86cba17df24d2bacc125e957b940c1349851f6d4c922bc49ad2",
+  "statut": "valide",
+  "motif": ""
  }
 }
