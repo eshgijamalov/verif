@@ -1828,5 +1828,15 @@
   "empreinte": "b006fbc183ec0de7dd036e3936a00596385c9270d4ef918d556a84489403152e",
   "statut": "valide",
   "motif": ""
+ },
+ "3b89bf4bb81a9777ebe19bd90bac67154c008730341cb7bc8b2a69855ca560ab": {
+  "date": "2026-12-29",
+  "langues": "tr>fr",
+  "type": "Decision de jonction",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "033debef5efd5872d9a52651a0c558ee6b9df26e0f04b5bcc36b505442a1f665",
+  "statut": "valide",
+  "motif": ""
  }
 }
