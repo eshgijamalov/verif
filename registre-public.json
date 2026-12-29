@@ -1798,5 +1798,15 @@
   "empreinte": "fa42c956599d231d9b37a78d043c85a69c0046d1c3f23bd4601e88d59e7b53d4",
   "statut": "valide",
   "motif": ""
+ },
+ "8e3a1915e8565c1ea3fc2b2e36d81736a1b417767cd4fbee1cd4d49266d4425a": {
+  "date": "2026-12-29",
+  "langues": "az>fr",
+  "type": "Procuration notariee",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "cde783cb953c6ebf07d473922a3cf3c0d88f8cf79665161d292a97a3e278276b",
+  "statut": "valide",
+  "motif": ""
  }
 }
