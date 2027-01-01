@@ -1888,5 +1888,15 @@
   "empreinte": "adadba79f123c455df782eae7b3f8ec7dad09065990eb618953208d4e38f8a6d",
   "statut": "valide",
   "motif": ""
+ },
+ "857fd1ea63c67a06549c80963000f84d9e92b15a78265a6afc3f2db5ff4ec7fa": {
+  "date": "2027-01-01",
+  "langues": "tr>fr",
+  "type": "Certificat d'immatriculation fiscale",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "956c0c89afd0bd3e1165855ffa41a42b0519050002863aa80472a34c05beb27c",
+  "statut": "valide",
+  "motif": ""
  }
 }
