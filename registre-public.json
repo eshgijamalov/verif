@@ -1878,5 +1878,15 @@
   "empreinte": "9bc96369755e38be46412d225685927a6069b3a9a1503c4fadb69e8da357427d",
   "statut": "valide",
   "motif": ""
+ },
+ "18a36ecf97ccd38fa2c5ceaa2688b98392a17e3a08ad04b19f6efea0ad1a6555": {
+  "date": "2027-01-01",
+  "langues": "tr>fr",
+  "type": "Extrait du registre des biens immobiliers",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "adadba79f123c455df782eae7b3f8ec7dad09065990eb618953208d4e38f8a6d",
+  "statut": "valide",
+  "motif": ""
  }
 }
