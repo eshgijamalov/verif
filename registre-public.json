@@ -1898,5 +1898,15 @@
   "empreinte": "956c0c89afd0bd3e1165855ffa41a42b0519050002863aa80472a34c05beb27c",
   "statut": "valide",
   "motif": ""
+ },
+ "ae7e1c89d334e6b7f25bf79cb572710004ca630b0df6601f3f5f22b7e7f91742": {
+  "date": "2027-01-01",
+  "langues": "tr>fr",
+  "type": "Acte de mariage",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "20fb30c048a8bff9c5bd76c1e8709c6379f4f3b71beffc2361906a251bb1938c",
+  "statut": "valide",
+  "motif": ""
  }
 }
