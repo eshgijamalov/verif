@@ -1918,5 +1918,15 @@
   "empreinte": "8725c9b93bc7cb98ab7d203cb3512f015e925220ace354e208d13c5a9ad5592f",
   "statut": "valide",
   "motif": ""
+ },
+ "09138aff18062f88f79143e206ff80725a9ac292f056257cb922f13d2c913385": {
+  "date": "2027-01-01",
+  "langues": "az>fr",
+  "type": "Carte de service SOCAR",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "003efb65653b5489d668ba6f43e7ab5cafe488f16b3d823642a9cacd7876399f",
+  "statut": "valide",
+  "motif": ""
  }
 }
