@@ -1858,5 +1858,15 @@
   "empreinte": "e3bf42ec57c5bd15ae4979ee2dee4dc3865ee9ba61ed30fdce6254890f42a598",
   "statut": "valide",
   "motif": ""
+ },
+ "857d766538a5c8c8b6f3c97be6d3126fcb7e29bc7d8000c8f33cc01bfe0fd5f4": {
+  "date": "2027-01-01",
+  "langues": "tr>fr",
+  "type": "Extrait du dossier medical",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "0861fb7f2dd191f95a5c60d2e333abd4cd093621de80040f43ee8fc71b013434",
+  "statut": "valide",
+  "motif": ""
  }
 }
