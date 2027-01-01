@@ -1848,5 +1848,15 @@
   "empreinte": "eefd3022f5ed68068b0a5f13e53cf08928a9d92e8aac5805c18c3d6809242947",
   "statut": "valide",
   "motif": ""
+ },
+ "3bf74272fc91a80e722dd41ec636625a7366a90a4713b72432e2d984cba32c99": {
+  "date": "2027-01-01",
+  "langues": "tr>fr",
+  "type": "Decision infraction administrative",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "e3bf42ec57c5bd15ae4979ee2dee4dc3865ee9ba61ed30fdce6254890f42a598",
+  "statut": "valide",
+  "motif": ""
  }
 }
