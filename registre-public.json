@@ -1938,5 +1938,15 @@
   "empreinte": "ac0d65f51d5e0b9317b6f8bde241cc3e390c0a8e35d03f53350f5a324b38d9e4",
   "statut": "valide",
   "motif": ""
+ },
+ "f8af9813399c740b567cc314a1346ed077a488bd0529d9cfefcf13b6dd40072a": {
+  "date": "2027-01-01",
+  "langues": "az>fr",
+  "type": "Livret de travail (extraits",
+  "pages": 2,
+  "pages_original": null,
+  "empreinte": "bc3f733133f376fe9a991590f13d2f79711a3aa7bc7ab05c17018e7b34e70cf1",
+  "statut": "valide",
+  "motif": ""
  }
 }
