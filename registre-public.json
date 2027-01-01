@@ -1868,5 +1868,15 @@
   "empreinte": "0861fb7f2dd191f95a5c60d2e333abd4cd093621de80040f43ee8fc71b013434",
   "statut": "valide",
   "motif": ""
+ },
+ "dba37e1b81e48ae449e7a9a99bf00c1d6f1476c2f1920183d13a73b018b3cd41": {
+  "date": "2027-01-01",
+  "langues": "tr>fr",
+  "type": "Attestation du Centre juridique du Caucase",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "9bc96369755e38be46412d225685927a6069b3a9a1503c4fadb69e8da357427d",
+  "statut": "valide",
+  "motif": ""
  }
 }
