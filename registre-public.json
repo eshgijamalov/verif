@@ -1948,5 +1948,15 @@
   "empreinte": "bc3f733133f376fe9a991590f13d2f79711a3aa7bc7ab05c17018e7b34e70cf1",
   "statut": "valide",
   "motif": ""
+ },
+ "bc8b0034ca8d48cf509f51fb32a28b2106c6c0a08c481bcfe74c6ddc6a135faa": {
+  "date": "2027-01-02",
+  "langues": "az>fr",
+  "type": "Recu de versement en especes Xalq Bank",
+  "pages": 1,
+  "pages_original": null,
+  "empreinte": "0426f587c5b9b28ed1cb960804804d03b59f5c717f10d94cb59d97ffcda64455",
+  "statut": "valide",
+  "motif": ""
  }
 }
